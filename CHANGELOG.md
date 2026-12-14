@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-14
+
 - Added actions and linting
 - The image installs dependencies with `uv` from a committed `uv.lock` instead of `pip`.
 - Coverage data (`COVERAGE_FILE`) and the uv cache are written to `/tmp`, since `/app` isn't
