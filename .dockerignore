@@ -1,0 +1,22 @@
+.git
+.gitignore
+.tmp
+# Redis persists the cached corpus here (docker-compose.yml). Several MB that
+# would otherwise be uploaded into the build context on every build.
+.docker
+.venv
+.idea
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+htmlcov
+.coverage
+tests
+dev
+.tmp/docs
+.claude
+*.md
+.env
+.env.*
+!.env.example
